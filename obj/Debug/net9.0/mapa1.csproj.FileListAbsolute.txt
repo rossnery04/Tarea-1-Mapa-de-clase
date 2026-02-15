@@ -1,0 +1,14 @@
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.AssemblyInfoInputs.cache
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.AssemblyInfo.cs
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.csproj.CoreCompileInputs.cache
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\bin\Debug\net9.0\mapa1.exe
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\bin\Debug\net9.0\mapa1.deps.json
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\bin\Debug\net9.0\mapa1.runtimeconfig.json
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\bin\Debug\net9.0\mapa1.dll
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\bin\Debug\net9.0\mapa1.pdb
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.dll
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\refint\mapa1.dll
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.pdb
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\mapa1.genruntimeconfig.cache
+C:\Users\seong\OneDrive\Desktop\tarea 1\mapa1\obj\Debug\net9.0\ref\mapa1.dll
